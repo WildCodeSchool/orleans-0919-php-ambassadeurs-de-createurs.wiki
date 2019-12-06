@@ -3,7 +3,7 @@
 * point 1 : Bonne ambiance dans l'équipe
 * point 2 : Les tâches du sprint 1 ont été toutes réalisées 
 ## Points faibles
-* point 1 : Certaines personnes ont dû attendre qu'une personne finisse son US pour avancer sur leurs tâches
+* point 1 : Certaines personnes ont dû attendre qu'une personne finisse sa US pour avancer sur leurs tâches
 * point 2... 
 ## Axe d'amélioration
 Il faut mieux découper les tâches des US
